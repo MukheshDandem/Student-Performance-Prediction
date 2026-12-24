@@ -1,0 +1,5 @@
+Model Metrics Log
+Logistic Regression Accuracy: 0.97
+Decision Tree Accuracy: 0.82
+Random Forest Accuracy: 0.90
+Best Model: Logistic Regression
